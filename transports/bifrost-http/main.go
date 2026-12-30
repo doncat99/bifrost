@@ -70,8 +70,8 @@ import (
 	bifrostServer "github.com/maximhq/bifrost/transports/bifrost-http/server"
 )
 
-//go:embed all:ui
-var uiContent embed.FS
+// OntoScience supplies its own UI and only uses Bifrost's API surface.
+var uiContent = embed.FS{}
 
 var Version string
 

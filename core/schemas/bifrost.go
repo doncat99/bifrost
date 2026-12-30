@@ -79,13 +79,7 @@ const (
 
 // SupportedBaseProviders is the list of base providers allowed for custom providers.
 var SupportedBaseProviders = []ModelProvider{
-	Anthropic,
-	Bedrock,
-	Cohere,
-	Gemini,
 	OpenAI,
-	HuggingFace,
-	Replicate,
 }
 
 // StandardProviders is the list of all built-in (non-custom) providers.
